@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "48280500489",
+    "project_id": "daily-buddy-341fd",
+    "storage_bucket": "daily-buddy-341fd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:48280500489:android:8fc0b4519bc0b032dd7bd8",
+        "android_client_info": {
+          "package_name": "com.dailybuddy.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4sFQaPNtdEQj3cLE93CSsm2gwLGZeGlo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

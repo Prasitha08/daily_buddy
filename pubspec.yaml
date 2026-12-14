@@ -1,0 +1,45 @@
+name: daily_buddy
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^4.14.0
+  flutter_local_notifications: ^22.3.1
+  flutter_timezone: ^5.1.0
+  timezone: ^0.11.1
+  firebase_auth: ^6.1.2
+  cloud_firestore: ^6.0.3
+  image_picker: ^1.2.3
+  firebase_storage: ^13.6.0
+  path_provider: ^2.1.5
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.6
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/daily_buddy_icon.png"
+  adaptive_icon_background: "#AEE3F8"
+  adaptive_icon_foreground: "assets/icon/daily_buddy_icon.png"
+
+flutter_native_splash:
+  color: "#AEE3F8"
+  image: assets/icon/daily_buddy_icon.png
+
+  android_12:
+    color: "#AEE3F8"
+    image: assets/icon/daily_buddy_icon.png
